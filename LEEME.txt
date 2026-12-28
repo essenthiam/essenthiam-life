@@ -1,1 +1,1 @@
-Publicar los archivos de esta carpeta en GitHub Pages (HTTPS). Abrir el enlace en Chrome e instalar desde el menú. Exportar JSON de la versión anterior y restaurarlo en Ajustes. Datos locales sin cifrado; no subir copias JSON al repositorio. Repeticiones crean 30 tareas diarias o 12 semanales independientes. Dibujos y 100 combinaciones de símbolos decorativos.
+Versión 3.1. Exporta tus datos antes de actualizar. Sube los seis archivos a main. Diario integrado y borradores de texto locales. Sin cifrado ni sincronización.
